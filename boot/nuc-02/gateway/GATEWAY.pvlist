@@ -1,6 +1,5 @@
 EVALUATION ORDER ALLOW, DENY 
  
-GW-nuc.*		ALLOW 
 CstatH.*	 	ALLOW  
 CstatV.*	 	ALLOW  
 CM.*			ALLOW	Freia
@@ -20,7 +19,8 @@ Cav1.*			ALLOW
 Cav2.*			ALLOW
 TS1-010RFC.*		ALLOW
 ESSPMAC.*		ALLOW
-MAG.*			ALLOW	Kevin
+MAG.*			ALLOW	MAG
 TR-LLRF.*		ALLOW
 ioc.*			ALLOW
 Llab.*			ALLOW
+GW-nuc-02:newAsFlag	ALLOW   admin

@@ -1,6 +1,8 @@
 UAG(Freia)	   {konrgaje,konrad} 
-UAG(Kevin)	   {kevpe345}
+UAG(admin)	   {theo,konrad,marek}
 UAG(Konrad)	   {konrgaje,konrad}
+UAG(Theo)	   {theo,theso557}
+UAG(MAG)	   {theso557,davcu822}
 HAG(CompCtrl) {phy-cele,phy-elta,uuc-srv232}
  
 ASG(DEFAULT) { 
@@ -13,12 +15,20 @@ ASG(Freia) {
 	UAG(Freia) 
    } 
 } 
-ASG(Kevin) { 
-   RULE(1,READ) 
-   RULE(1,WRITE){ 
-	UAG(Kevin) 
-   } 
-} 
+
+ASG(MAG) {
+   RULE(1,READ)
+   RULE(1,WRITE){
+        UAG(MAG)
+   }
+}
+ASG(admin) {
+   RULE(1,READ)
+   RULE(1,WRITE){
+        UAG(admin)
+   }
+}
+ 
 ASG(Konrad) { 
    RULE(1,READ) 
    RULE(1,WRITE){ 
