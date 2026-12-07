@@ -67,7 +67,7 @@ iocshLoad("$(superv_DIR)/computer-1p.iocsh","IP_ADDR=192.168.10.102,P=Ctrl-vsrv0
 iocshLoad("$(superv_DIR)/computer-3p.iocsh","IP_ADDR=192.168.10.61,P=Ctrl-freiaSrv2,PART1=disk-root,CH1=6,PART2=disk-boot,CH2=34,PART3=disk-boot_efi,CH3=36")
 
 # HOST_16 (freia-arcapl2.physics.uu.se)
-iocshLoad("$(superv_DIR)/computer-3p.iocsh","IP_ADDR=130.238.200.143,P=Ctrl-arcApl2,PART1=disk-root,PART2=disk-boot,PART3=disk-home")
+iocshLoad("$(superv_DIR)/computer-2p.iocsh","IP_ADDR=130.238.200.143,P=Ctrl-arcApl2,PART1=disk-root,PART2=disk-data1")
 
 # HOST_17 (phoebus-srv)
 iocshLoad("$(superv_DIR)/computer-3p.iocsh","IP_ADDR=192.168.10.90,P=Ctrl-phoebusSrv,PART1=disk-root,PART2=disk-boot,PART3=disk-home")
@@ -88,7 +88,7 @@ iocshLoad("$(superv_DIR)/computer-3p.iocsh","IP_ADDR=192.168.10.132,P=Ctrl-nuc12
 iocshLoad("$(superv_DIR)/computer-2p.iocsh","IP_ADDR=130.238.147.164,P=Ctrl-freiaOlog,PART1=disk-root,PART2=disk-boot")
 
 # HOST_23 (freia-arcapl3)
-iocshLoad("$(superv_DIR)/computer-3p.iocsh","IP_ADDR=130.238.200.147,P=Ctrl-arcApl3,PART1=disk-root,PART2=disk-boot,PART3=disk-data")
+#iocshLoad("$(superv_DIR)/computer-3p.iocsh","IP_ADDR=130.238.200.147,P=Ctrl-arcApl3,PART1=disk-root,PART2=disk-boot,PART3=disk-data")
 
 # HOST_24 (ubuntu-srv1)
 iocshLoad("$(superv_DIR)/computer-3p.iocsh","IP_ADDR=192.168.10.64,P=Ctrl-ubuntuSrv1,PART1=disk-root,PART2=disk-boot,PART3=disk-data1")
@@ -107,15 +107,15 @@ iocshLoad("$(superv_DIR)/tomcat-mon.iocsh", "IP_ADDR=http://freia-arcapl2.physic
 iocshLoad("$(superv_DIR)/tomcat-mon.iocsh", "IP_ADDR=http://freia-arcapl2.physics.uu.se:17666,P=Ctrl-arcApl2:engine-,PDEV=engine2")
 iocshLoad("$(superv_DIR)/tomcat-mon.iocsh", "IP_ADDR=http://freia-arcapl2.physics.uu.se:17667,P=Ctrl-arcApl2:etl-,PDEV=etl2")
 iocshLoad("$(superv_DIR)/tomcat-mon.iocsh", "IP_ADDR=http://freia-arcapl2.physics.uu.se:17668,P=Ctrl-arcApl2:retrieval-,PDEV=retrieval2")
-iocshLoad("$(superv_DIR)/tomcat-mon.iocsh", "IP_ADDR=http://freia-arcapl3.physics.uu.se:17665,P=Ctrl-arcApl3:mgmt-,PDEV=mgmt3")
-iocshLoad("$(superv_DIR)/tomcat-mon.iocsh", "IP_ADDR=http://freia-arcapl3.physics.uu.se:17666,P=Ctrl-arcApl3:engine-,PDEV=engine3")
-iocshLoad("$(superv_DIR)/tomcat-mon.iocsh", "IP_ADDR=http://freia-arcapl3.physics.uu.se:17667,P=Ctrl-arcApl3:etl-,PDEV=etl3")
-iocshLoad("$(superv_DIR)/tomcat-mon.iocsh", "IP_ADDR=http://freia-arcapl3.physics.uu.se:17668,P=Ctrl-arcApl3:retrieval-,PDEV=retrieval3")
+#iocshLoad("$(superv_DIR)/tomcat-mon.iocsh", "IP_ADDR=http://freia-arcapl3.physics.uu.se:17665,P=Ctrl-arcApl3:mgmt-,PDEV=mgmt3")
+#iocshLoad("$(superv_DIR)/tomcat-mon.iocsh", "IP_ADDR=http://freia-arcapl3.physics.uu.se:17666,P=Ctrl-arcApl3:engine-,PDEV=engine3")
+#iocshLoad("$(superv_DIR)/tomcat-mon.iocsh", "IP_ADDR=http://freia-arcapl3.physics.uu.se:17667,P=Ctrl-arcApl3:etl-,PDEV=etl3")
+#iocshLoad("$(superv_DIR)/tomcat-mon.iocsh", "IP_ADDR=http://freia-arcapl3.physics.uu.se:17668,P=Ctrl-arcApl3:retrieval-,PDEV=retrieval3")
 
 # Archiver Appliance monitoring
 iocshLoad("$(superv_DIR)/aa-metrics.iocsh", "IP_ADDR=http://freia-arcapl1.physics.uu.se:17665/mgmt/bpl/getApplianceMetrics,P=Ctrl-arcApl1:aa-metrics:,PDEV=aa1mon")
 iocshLoad("$(superv_DIR)/aa-metrics.iocsh", "IP_ADDR=http://freia-arcapl2.physics.uu.se:17665/mgmt/bpl/getApplianceMetrics,P=Ctrl-arcApl2:aa-metrics:,PDEV=aa2mon")
-iocshLoad("$(superv_DIR)/aa-metrics.iocsh", "IP_ADDR=http://freia-arcapl3.physics.uu.se:17665/mgmt/bpl/getApplianceMetrics,P=Ctrl-arcApl3:aa-metrics:,PDEV=aa3mon")
+#iocshLoad("$(superv_DIR)/aa-metrics.iocsh", "IP_ADDR=http://freia-arcapl3.physics.uu.se:17665/mgmt/bpl/getApplianceMetrics,P=Ctrl-arcApl3:aa-metrics:,PDEV=aa3mon")
 iocshLoad("$(superv_DIR)/aa-metrics.iocsh", "IP_ADDR=http://192.168.10.207:17665/mgmt/bpl/getApplianceMetrics,P=Ctrl-oldpc04:aa-metrics:,PDEV=aaoldpcmon")
 
 iocshLoad("$(autosave_DIR)/autosave.iocsh", "AS_TOP=/opt/epics/autosave,IOCNAME=$(IOCNAME)")
